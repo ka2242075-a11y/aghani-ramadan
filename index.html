@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101b35"><meta name="description" content="أغاني رمضان - مكتبة رمضانية عربية">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>أغاني رمضان</title>
+</head>
+<body>
+<header class="top">
+  <div class="moon">☾</div><div><p class="eyebrow">مكتبة رمضانية</p><h1>أغاني رمضان</h1><p class="sub">أجمل ذكريات الشهر الكريم في مكان واحد</p></div>
+  <button id="installBtn" class="install" hidden>تثبيت التطبيق</button>
+</header>
+<main>
+  <section class="searchbar"><input id="search" type="search" placeholder="ابحث عن أغنية أو فنان..." aria-label="بحث"><button id="clearSearch">مسح</button></section>
+  <nav id="filters" class="filters" aria-label="تصنيفات الأغاني"></nav>
+  <section class="welcome"><div><strong>رمضان كريم 🌙</strong><p>اختَر أغنية للاستماع، أو أضف ملفاتك الصوتية لتستمع إليها دون إنترنت.</p></div><span>♫</span></section>
+  <section><div class="sectionhead"><h2 id="listTitle">كل الأغاني</h2><span id="count"></span></div><div id="songs" class="songs"></div></section>
+  <section class="localbox"><h2>أغانيك على الجهاز</h2><p>أضف ملفات MP3 تملكها أو لديك حق استخدامها. تظل الملفات على جهازك ولا تُرفع إلى أي خادم.</p><label class="filelabel">اختيار ملفات صوتية<input id="localFiles" type="file" accept="audio/*" multiple></label><div id="localList"></div></section>
+  <section class="favbox"><h2>المفضلة</h2><div id="favorites" class="favorites">لم تضف أغاني للمفضلة بعد.</div></section>
+</main>
+<footer>مصمم ليكون خفيفاً على هواتف أندرويد • المحتوى الصوتي يخضع لحقوق أصحابه</footer>
+<div class="player" id="player"><div class="now"><span class="disc">♫</span><div><b id="nowTitle">اختر أغنية</b><small id="nowArtist">جاهز للاستماع</small></div></div><audio id="audio" controls preload="none"></audio></div>
+<script src="app.js"></script>
+</body></html>
