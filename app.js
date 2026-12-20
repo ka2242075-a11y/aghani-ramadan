@@ -37,7 +37,7 @@ async function loadAudioFiles(){
 async function restoreLocalSongs(){
  try{
   const files=await loadAudioFiles();
-  localSongs=files.map(item=>({title:item.name.replace(/\\.[^.]+$/,""),artist:"ملف من جهازك",category:"ملفاتي",file:URL.createObjectURL(item.blob),localId:item.id}));
+  localSongs=files.map(item=>({title:item.name.replace(/\.[^.]+$/,""),artist:"ملف من جهازك",category:"ملفاتي",file:URL.createObjectURL(item.blob),localId:item.id}));
   renderSongs();renderFavs();
  }catch(error){console.warn("Local audio restore:",error);}
 }
@@ -58,7 +58,7 @@ $("localFiles").addEventListener("change",async e=>{
  try{
   for(const file of files){
    const id=await saveAudioFile(file);
-   localSongs.push({title:file.name.replace(/\\.[^.]+$/,""),artist:"ملف من جهازك",category:"ملفاتي",file:URL.createObjectURL(file),localId:id});
+   localSongs.push({title:file.name.replace(/\.[^.]+$/,""),artist:"ملف من جهازك",category:"ملفاتي",file:URL.createObjectURL(file),localId:id});
   }
   renderFilters();active="ملفاتي";renderFilters();renderSongs();renderFavs();
   $("nowArtist").textContent="تم حفظ الملفات على جهازك ويمكنك تشغيلها من قسم ملفاتي.";
